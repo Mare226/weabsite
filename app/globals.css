@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-black text-fog antialiased;
+}
+
+a {
+  @apply transition-colors;
+}
+
+.card {
+  @apply rounded-2xl border border-white/10 bg-steel/50;
+}
+
+.section {
+  @apply mx-auto w-full max-w-6xl px-4 py-12 md:px-6 md:py-16;
+}
